@@ -1,10 +1,1 @@
-#EXTM3U
 
-#EXTINF:-1 tvg-id="tn" tvg-name="TODO NOTICIAS" group-title="Noticias",TODO NOTICIAS
-http://168.194.103.219:2550/play/a06j/index.m3u8
-
-#EXTINF:-1 tvg-id="ae" tvg-name="A&E HD" group-title="Entretenimiento",A&E HD
-http://168.194.103.219:2550/play/a03y/index.m3u8
-
-#EXTINF:-1 tvg-id="amc" tvg-name="AMC HD" group-title="Peliculas",AMC HD
-http://168.194.103.219:2550/play/a04a/index.m3u8
